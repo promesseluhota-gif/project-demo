@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HEPHZIBAH Medical Center | Nsambya Kirombe</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 0;
+        }
+        .service-card img {
+            height: 200px;
+            object-fit: cover;
+        }
+        .footer {
+            background-color: #212529;
+            color: white;
+            padding: 40px 0;
+        }
+        section {
+            padding: 60px 0;
+        }
+        .nav-link:hover {
+            color: #ffd634 !important;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#"><img src="image_2b7ccce1.png" alt="logo" width="200px" height="150px"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold">HEPHZIBAH Medical Center</h1>
+            <p class="lead">Providing Professional and Compassionate Healthcare in Nsambya Kirombe.</p>
+            <a href="#contact" class="btn btn-warning btn-lg">Book Appointment</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <h2>About Our Center</h2>
+                <p>Located on Gogonya Road, Nsambya Kirombe, HEPHZIBAH Medical Center is a state-of-the-art facility dedicated to delivering high-quality medical services. We pride ourselves on our expert medical team and patient-centered care approach.</p>
+            </div>
+            <div class="col-md-6 text-center">
+                <i class="fas fa-hospital-symbol fa-10x text-primary"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Our Specialized Services</h2>
+            <div class="row g-4">
+                <!-- General Care -->
+                <div class="col-md-4">
+                    <div class="card h-100 service-card shadow-sm">
+                        <img src="general med.jpg" class="card-img-top" alt="General Care">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">General Care</h5>
+                            <p class="card-text">Comprehensive primary healthcare and routine check-ups for individuals and families.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Laboratory -->
+                <div class="col-md-4">
+                    <div class="card h-100 service-card shadow-sm">
+                        <img src="lab.jpg" class="card-img-top" alt="Laboratory">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Laboratory</h5>
+                            <p class="card-text">Modern diagnostic laboratory providing accurate results for effective clinical decisions.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gynecology -->
+                <div class="col-md-4">
+                    <div class="card h-100 service-card shadow-sm">
+                        <img src="Obstetrics-Gynecology.jpg" class="card-img-top" alt="Gynecology">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Gynecology & Obstetric</h5>
+                            <p class="card-text">Specialized healthcare for women's reproductive health and pregnancy management.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Maternity -->
+                <div class="col-md-4">
+                    <div class="card h-100 service-card shadow-sm">
+                        <img src="Maternity.jpg" class="card-img-top" alt="Maternity">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Maternity</h5>
+                            <p class="card-text">A safe and comfortable environment for childbirth with 24/7 nursing support.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Neonatology -->
+                <div class="col-md-4">
+                    <div class="card h-100 service-card shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1555252333-9f8e92e65df9?w=500&q=80" class="card-img-top" alt="Neonatology">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Neonatology</h5>
+                            <p class="card-text">Specialized medical care for newborn infants, especially the ill or premature.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Pediatric -->
+                <div class="col-md-4">
+                    <div class="card h-100 service-card shadow-sm">
+                        <img src=" pediatric img.jpg" class="card-img-top" alt="Pediatric">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Pediatric</h5>
+                            <p class="card-text">Healthcare services dedicated to the physical and emotional well-being of children.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Cardiology -->
+                <div class="col-md-4">
+                    <div class="card h-100 service-card shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1628348068343-c6a848d2b6dd?w=500&q=80" class="card-img-top" alt="Cardiology">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Cardiology</h5>
+                            <p class="card-text">Expert heart health services including diagnostics and cardiac care management.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Neurology -->
+                <div class="col-md-4">
+                    <div class="card h-100 service-card shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=500&q=80" class="card-img-top" alt="Neurology">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Neurology</h5>
+                            <p class="card-text">Diagnosis and treatment of disorders of the brain and nervous system.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Oncology -->
+                <div class="col-md-4">
+                    <div class="card h-100 service-card shadow-sm">
+                        <img src="cancer ribbon.jpg" class="card-img-top" alt="Oncology">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Oncology</h5>
+                            <p class="card-text">Compassionate cancer care with advanced treatment and support systems.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section id="contact" class="container">
+        <div class="row">
+            <div class="col-md-5">
+                <h2 class="mb-4">Contact Information</h2>
+                <p><i class="fas fa-map-marker-alt text-primary me-2"></i> Nsambya kirombe, Gogonya Road</p>
+                <p><i class="fab fa-whatsapp text-success me-2"></i> +243971011348</p>
+                <p><i class="fas fa-phone text-primary me-2"></i> 0766278648</p>
+                <p><i class="fas fa-envelope text-primary me-2"></i> hephzibahmedicalcenter@gmail.com</p>
+            </div>
+            <div class="col-md-7">
+                <h2 class="mb-4">Send Us a Message</h2>
+                <form>
+                    <div class="form-group mb-3">
+                        <label class="form-label">Name</label>
+                        <input type="text" class="form-control" placeholder="Enter your full name">
+                    </div>
+                    <div class="form-group mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control" placeholder="Enter your email address">
+                    </div>
+                    <div class="form-group mb-3">
+                        <label class="form-label">Message</label>
+                        <textarea class="form-control" rows="4" placeholder="How can we help you?"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary px-5">Send</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <h5>HEPHZIBAH Medical Center</h5>
+                    <p>Providing quality healthcare in Nsambya kirombe, Gogonya Road.</p>
+                    <p>Tel: 0766278648 | WhatsApp: +243971011348</p>
+                </div>
+                <div class="col-md-6 mb-3 text-md-end">
+                    <h5>Follow Us</h5>
+                    <a href="#" class="text-white me-3 fs-4"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-white me-3 fs-4"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-white fs-4"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <hr class="bg-light">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2026 Promess Luhota; All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html
